@@ -48,6 +48,9 @@ import { RevealDirective } from './reveal.directive';
         @if (project().demo_url; as demo) {
           <a class="btn small ghost" [href]="demo" target="_blank" rel="noopener">Live demo</a>
         }
+        @for (l of project().links ?? []; track l.url) {
+          <a class="btn small ghost" [href]="l.url" target="_blank" rel="noopener">{{ l.label }}</a>
+        }
       </div>
     </article>
   `,
@@ -57,7 +60,7 @@ import { RevealDirective } from './reveal.directive';
     .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; font-size: 0.85em; }
     .mono-chip { margin-bottom: 10px; }
     .topic { font-family: var(--font-mono); color: var(--muted); }
-    .links { display: flex; gap: 10px; margin-top: 15px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
   `,
 })
 export class ProjectCard {

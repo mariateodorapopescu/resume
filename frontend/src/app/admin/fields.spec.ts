@@ -15,3 +15,18 @@ describe('admin form helpers', () => {
     expect(back['featured']).toBe(true);
   });
 });
+
+describe('links fields', () => {
+  it('turns "Label | url" lines into links and back', () => {
+    const fields = FIELDS.research;
+    const values = toFormValues(fields, null);
+    values['title'] = 'Paper';
+    values['links'] = 'PDF | https://example.org/a.pdf\nhttps://example.org/b';
+    const out = fromFormValues(fields, values);
+    expect(out['links']).toEqual([
+      { label: 'PDF', url: 'https://example.org/a.pdf' },
+      { label: 'https://example.org/b', url: 'https://example.org/b' },
+    ]);
+    expect(toFormValues(fields, out)['links']).toBe('PDF | https://example.org/a.pdf\nhttps://example.org/b | https://example.org/b');
+  });
+});

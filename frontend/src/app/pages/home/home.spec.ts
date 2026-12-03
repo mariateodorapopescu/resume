@@ -17,7 +17,7 @@ describe('Home', () => {
       profile: { name: 'Ana', tagline: 'Teacher', about: '', photo: '', github_username: 'ana',
         contacts: [{ kind: 'email', label: 'ana@example.com', url: 'mailto:ana@example.com' }] },
       education: [{ id: 'e', institution: 'UPB', degree: 'BSc', period: '2021', coursework: ['OOP'], order: 0 }],
-      experience: [], featured_projects: [], skills: [], activities: [],
+      experience: [], featured_projects: [], skills: [], activities: [], research: [],
     });
     fixture.detectChanges();
     const el = fixture.nativeElement as HTMLElement;

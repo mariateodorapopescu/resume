@@ -29,6 +29,7 @@ export class Dashboard {
     { id: 'experience', label: 'Experiență' },
     { id: 'education', label: 'Educație' },
     { id: 'skills', label: 'Competențe' },
+    { id: 'research', label: 'Cercetare' },
     { id: 'activities', label: 'Activități' },
   ];
   readonly fields = FIELDS;

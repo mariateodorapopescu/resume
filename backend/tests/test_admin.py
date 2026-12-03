@@ -75,3 +75,10 @@ def test_me(client, auth_headers):
 def test_no_login_without_configured_password(app, client):
     app.config["ADMIN_PASSWORD_HASH"] = ""
     assert client.post("/api/auth/login", json={"username": "popi", "password": PASSWORD}).status_code == 401
+
+
+def test_admin_can_add_research_and_rejects_unsafe_links(client, auth_headers):
+    ok = {"title": "Paper nou", "venue": "Conf", "links": [{"label": "PDF", "url": "https://example.org/p.pdf"}]}
+    assert client.post("/api/admin/research", json=ok, headers=auth_headers).status_code == 201
+    bad = {"title": "X", "links": [{"label": "rău", "url": "javascript:alert(1)"}]}
+    assert client.post("/api/admin/research", json=bad, headers=auth_headers).status_code == 422

@@ -27,6 +27,9 @@
           <h3>{{ e.institution }}</h3>
           <p>{{ e.degree }}</p>
           <p>{{ e.period }}</p>
+          @if (e.details) {
+            <p class="details">{{ e.details }}</p>
+          }
           @if (e.coursework.length) {
             <div class="coursework">
               <strong>Relevant Coursework</strong>
@@ -59,6 +62,30 @@
               </ul>
             }
           </div>
+        </article>
+      }
+    </section>
+  }
+
+  @if (r.research.length) {
+    <section class="panel" appReveal id="research" aria-labelledby="h-research">
+      <h2 class="section-title" id="h-research">Research &amp; Publications</h2>
+      @for (x of r.research; track x.id) {
+        <article class="card" appReveal>
+          <h3 class="card-title">{{ x.title }} <span class="card-date">{{ x.period }}</span></h3>
+          @if (x.venue || x.kind) {
+            <div class="mono-chip">{{ x.kind }}@if (x.kind && x.venue) { · }{{ x.venue }}</div>
+          }
+          @if (x.description) {
+            <p class="prose">{{ x.description }}</p>
+          }
+          @if (x.links.length) {
+            <div class="links">
+              @for (l of x.links; track l.url) {
+                <a class="btn small ghost" [href]="l.url" target="_blank" rel="noopener">{{ l.label }}</a>
+              }
+            </div>
+          }
         </article>
       }
     </section>

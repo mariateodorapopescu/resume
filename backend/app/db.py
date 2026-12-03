@@ -8,7 +8,7 @@ from flask import current_app
 from pymongo import ASCENDING, MongoClient
 
 # Colecțiile pe care le are aplicația. Admin-ul poate edita doar acestea.
-LIST_COLLECTIONS = ("projects", "experience", "education", "skills", "activities")
+LIST_COLLECTIONS = ("projects", "experience", "education", "skills", "activities", "research")
 
 
 def init_db(app, db=None):
@@ -30,5 +30,5 @@ def ensure_indexes(db):
     # un repo GitHub corespunde cel mult unui proiect (sparse = ignoră proiectele fără repo)
     db.projects.create_index([("github.name", ASCENDING)], unique=True, sparse=True)
     db.projects.create_index([("featured", ASCENDING), ("order", ASCENDING)])
-    for name in ("experience", "education", "skills", "activities"):
+    for name in ("experience", "education", "skills", "activities", "research"):
         db[name].create_index([("order", ASCENDING)])

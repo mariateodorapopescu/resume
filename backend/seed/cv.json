@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Maria-Teodora Popescu",
-    "tagline": "Computer Science Student",
+    "tagline": "Teaching Assistant · MSc Student in E-Government",
     "photo": "assets/itsme.jpg",
     "contacts": [
       {
@@ -29,33 +29,198 @@
   },
   "education": [
     {
-      "institution": "University POLITEHNICA of Bucharest",
-      "degree": "Bachelor's Degree in Computer Science and Engineering",
-      "period": "2021 – 2025 (Expected)",
+      "institution": "National University for Science and Technology POLITEHNICA of Bucharest — Faculty of Automatic Control and Computers",
+      "degree": "Master's Degree in E-Government",
+      "period": "2025 – Expected 2027",
+      "details": "",
       "coursework": [
-        "Distributed Data Bases",
-        "Database Administration",
-        "Software Project Management",
+        "E-Gov Project Management",
+        "Web Development"
+      ],
+      "order": 0
+    },
+    {
+      "institution": "National University for Science and Technology POLITEHNICA of Bucharest — Faculty of Automatic Control and Computers",
+      "degree": "Bachelor's Degree in Computer Science and Engineering",
+      "period": "2021 – 2025",
+      "details": "Overall GPA: 8.90/10 — Bachelor's Thesis: 10/10",
+      "coursework": [
+        "Artificial Intelligence",
         "Data Structures & Algorithms",
         "Object-Oriented Programming",
+        "Linux",
+        "Database Administration",
+        "Software Project Management",
+        "Distributed Data Bases",
         "Operating System Usage",
         "Communication Protocols",
         "Local Networks"
       ],
-      "order": 0
+      "order": 1
     }
   ],
   "experience": [
     {
-      "role": "Undergraduate Teaching Assistant",
-      "period": "February 2024 – June 2024",
-      "organization": "Communication Protocols Course | University POLITEHNICA of Bucharest",
-      "description": "Collaborated with course professors to develop comprehensive teaching materials and provided personalized academic support to undergraduate students. Enhanced student understanding of communication protocols and networking concepts through structured tutoring sessions and practical demonstrations.",
-      "highlights": [],
+      "role": "Teaching Assistant",
+      "organization": "National University for Science and Technology POLITEHNICA of Bucharest",
+      "period": "Sept 2025 – Present",
+      "description": "",
+      "highlights": [
+        "Laboratory Instruction: Conducted weekly hands-on laboratory sessions covering Communication Protocols, Local Networks, Operating System Usage, Combinational Logic, Software Project Management, Informational Systems Integration, Performance Evaluation and Applied Data Analysis."
+      ],
       "order": 0
+    },
+    {
+      "role": "Educational Instructor",
+      "organization": "Centrul de Meditații și Dezvoltare Personală",
+      "period": "Sept – Nov 2025",
+      "description": "",
+      "highlights": [
+        "Teaching: Teaching Programming C++ and algorithms to prepare students for the Baccalaureate and faculty admission exams by translating complex concepts into clear teaching materials for students of all skill levels."
+      ],
+      "order": 1
+    },
+    {
+      "role": "Educational Instructor",
+      "organization": "IT Junior",
+      "period": "Mar – May 2025",
+      "description": "",
+      "highlights": [
+        "Programming Instruction: Taught C++ and JavaScript using project-based methods, translating complex concepts into clear, actionable learning for students of all skill levels."
+      ],
+      "order": 2
+    },
+    {
+      "role": "Undergraduate Teaching Assistant",
+      "organization": "Communication Protocols & Local Networks | National University for Science and Technology POLITEHNICA of Bucharest",
+      "period": "Feb 2024 – Feb 2025",
+      "description": "Collaborated with course professors to develop comprehensive teaching materials and provided personalized academic support to undergraduate students. Enhanced student understanding of communication protocols and networking concepts through structured tutoring sessions and practical demonstrations.",
+      "highlights": [
+        "Teaching Support: Organized practical tests, coordinated assignments, and assisted with course examinations for the teaching teams for Communication Protocols, Local Networks."
+      ],
+      "order": 3
     }
   ],
   "projects": [
+    {
+      "slug": "personal-blog-page",
+      "title": "Personal blog page",
+      "period": "March 2026 – Present",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "REST API",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Developing a scalable blog type web app using MVC architecture, achieving a less than 200ms response time for user profile queries.",
+        "Implementing a secure authentication system with BCrypt hashing."
+      ],
+      "summary": "Developing a scalable blog type web app using MVC architecture, achieving a less than 200ms response time for user profile queries.",
+      "repo_url": "https://github.com/mariateodorapopescu/askmeanything",
+      "demo_url": null,
+      "github_name": "askmeanything",
+      "links": [],
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 0,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "skincare-recommender-system",
+      "title": "Recommender System (AI) for Skincare Cosmetics",
+      "period": "Nov 2025",
+      "tech": [
+        "Python",
+        "Flask",
+        "REST API",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PostgreSQL"
+      ],
+      "highlights": [
+        "Content-based recommendation system using TF-IDF vectorization and Cosine Similarity.",
+        "Implemented modular Python backend with REST API endpoints, user profiling, and advanced filtering over 8,500+ products."
+      ],
+      "summary": "Content-based recommendation system using TF-IDF vectorization and Cosine Similarity.",
+      "repo_url": "https://github.com/mariateodorapopescu/sr_cosmetice",
+      "demo_url": null,
+      "github_name": "sr_cosmetice",
+      "links": [],
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 1,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "global-suicide-rates-analysis",
+      "title": "Global Suicide Rates Analysis – Machine Learning (AI/ML) Project",
+      "period": "Mar – May 2025",
+      "tech": [
+        "Python",
+        "Pandas",
+        "Scikit-learn",
+        "ARIMA",
+        "Prophet"
+      ],
+      "highlights": [
+        "Led comprehensive analysis of global suicide rates using advanced ML techniques including Random Forest, Gradient Boosting, clustering analysis, and time series forecasting.",
+        "Developed predictive models identifying key demographic and socio-economic factors."
+      ],
+      "summary": "Led comprehensive analysis of global suicide rates using advanced ML techniques including Random Forest, Gradient Boosting, clustering analysis, and time series forecasting.",
+      "repo_url": null,
+      "demo_url": null,
+      "github_name": null,
+      "links": [
+        {
+          "label": "Google Colab",
+          "url": "https://colab.research.google.com/drive/1M9zDK3Wm4p97CIQmXgAbMJM5vNDNt9V7"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://docs.google.com/document/d/1dmxGUODDx3lIvLtH-igWeGqKlDcRgvW-3UHiHmCelSU/edit"
+        }
+      ],
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 2,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "team-management-system-game-project",
+      "title": "Team Management System for a game project",
+      "period": "Oct 2024 – Jan 2025",
+      "tech": [
+        "Agile/Scrum",
+        "Jira",
+        "GitLab"
+      ],
+      "highlights": [
+        "Served as Project Manager for a collaborative Agile software project.",
+        "Led sprint planning, backlog grooming, and cross-team coordination using Jira for story and bug tracking.",
+        "Managed deliverables, CI pipeline setup, and stakeholder communication across a distributed team."
+      ],
+      "summary": "Served as Project Manager for a collaborative Agile software project.",
+      "repo_url": null,
+      "demo_url": null,
+      "github_name": null,
+      "links": [
+        {
+          "label": "GitLab Repository",
+          "url": "https://gitlab.cs.pub.ro/mps-2024/joi_8_echipa1/proiect-mps/-/wikis/Configurare-repo-proiect"
+        }
+      ],
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 3,
+      "category": "Research & Development"
+    },
     {
       "slug": "leave-management-system",
       "title": "Leave Management System",
@@ -85,33 +250,34 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 0,
-      "category": "Research & Development"
+      "order": 4,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "intelligent-timetable-generator",
-      "title": "Intelligent Timetable Generator",
+      "title": "Timetable AI Generator",
       "period": "April 2024",
       "tech": [
         "Python",
-        "Artificial Intelligence",
-        "Heuristic Algorithms"
+        "AI Heuristic Algorithms"
       ],
       "highlights": [
-        "Implemented an automatic timetable generation solution utilizing advanced AI algorithms to generate optimized schedules",
-        "Employed heuristic and numerical analysis algorithms including Hill Climbing and Monte Carlo Tree Search methods",
+        "Implemented automatic schedule generation using Hill Climbing and Monte Carlo Tree Search.",
+        "Focused on algorithmic correctness, debugging complex constraint systems, and performance trade-offs.",
         "Optimized algorithmic performance to satisfy both soft and hard constraints including room assignments, professor availability, and course requirements",
         "Conducted comprehensive performance analysis: Hill Climbing demonstrated faster execution but higher error rates, while Monte Carlo Tree Search provided more stable solutions with increased computational resource requirements"
       ],
-      "summary": "Implemented an automatic timetable generation solution utilizing advanced AI algorithms to generate optimized schedules",
+      "summary": "Implemented automatic schedule generation using Hill Climbing and Monte Carlo Tree Search.",
       "repo_url": "https://github.com/mariateodorapopescu/orareeee",
       "demo_url": null,
       "github_name": "orareeee",
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 1,
-      "category": "Research & Development"
+      "order": 5,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "multithreaded-task-scheduler",
@@ -134,8 +300,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 2,
-      "category": "Research & Development"
+      "order": 6,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "diamonds-vs-hexagones-game-engine",
@@ -160,8 +327,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 3,
-      "category": "Research & Development"
+      "order": 7,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "parallel-marching-squares-algorithm",
@@ -185,8 +353,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 4,
-      "category": "Research & Development"
+      "order": 8,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "vanillatodo-list-web-application",
@@ -212,8 +381,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 5,
-      "category": "Research & Development"
+      "order": 9,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "restful-book-server-api",
@@ -238,8 +408,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 6,
-      "category": "Research & Development"
+      "order": 10,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "intelligent-chess-bot",
@@ -262,8 +433,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 7,
-      "category": "Research & Development"
+      "order": 11,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "network-notification-system",
@@ -286,8 +458,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 8,
-      "category": "Research & Development"
+      "order": 12,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "university-online-catalog-system",
@@ -312,8 +485,9 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 9,
-      "category": "Research & Development"
+      "order": 13,
+      "category": "Research & Development",
+      "links": []
     },
     {
       "slug": "elf-dynamic-loader",
@@ -336,11 +510,79 @@
       "source": "cv",
       "featured": true,
       "hidden": false,
-      "order": 10,
-      "category": "Research & Development"
+      "order": 14,
+      "category": "Research & Development",
+      "links": []
     }
   ],
   "skills": [
+    {
+      "name": "Languages",
+      "items": [
+        "English C1",
+        "Romanian Native"
+      ],
+      "order": 0
+    },
+    {
+      "name": "Technologies",
+      "items": [
+        "Python",
+        "Java",
+        "C",
+        "TypeScript (learning)",
+        "React (learning)",
+        "PL/SQL",
+        "Linux",
+        "MySQL",
+        "MSSQL",
+        "MongoDB"
+      ],
+      "order": 1
+    },
+    {
+      "name": "Methodologies",
+      "items": [
+        "Agile/Scrum",
+        "REST APIs",
+        "OOP",
+        "Design Patterns"
+      ],
+      "order": 2
+    },
+    {
+      "name": "Interests",
+      "items": [
+        "Web Dev",
+        "Software Architecture",
+        "UI/UX",
+        "AI/ML",
+        "NLP",
+        "Education",
+        "Data Analytics",
+        "Full-Stack Development",
+        "Software Engineering",
+        "UI/UX Design",
+        "Database Systems",
+        "Educational Technology",
+        "Computer Science Research"
+      ],
+      "order": 3
+    },
+    {
+      "name": "Soft Skills",
+      "items": [
+        "Adaptability",
+        "Analytical Skills",
+        "Problem Solving",
+        "Detail-Oriented",
+        "Analytical Thinking",
+        "Detail-Oriented Analysis",
+        "Creative Problem-Solving",
+        "Team Leadership"
+      ],
+      "order": 4
+    },
     {
       "name": "Programming Languages - Advanced",
       "items": [
@@ -352,7 +594,7 @@
         "CSS3",
         "JavaScript"
       ],
-      "order": 0
+      "order": 5
     },
     {
       "name": "Programming Languages - Intermediate",
@@ -367,7 +609,7 @@
         "Racket",
         "Haskell"
       ],
-      "order": 1
+      "order": 6
     },
     {
       "name": "Development Tools & Technologies",
@@ -385,33 +627,7 @@
         "Vitis HLS",
         "Docker"
       ],
-      "order": 2
-    },
-    {
-      "name": "Research Interests & Specializations",
-      "items": [
-        "Data Analytics",
-        "Full-Stack Development",
-        "Software Engineering",
-        "UI/UX Design",
-        "Database Systems",
-        "AI/ML",
-        "Educational Technology",
-        "Computer Science Research"
-      ],
-      "order": 3
-    },
-    {
-      "name": "Professional Competencies",
-      "items": [
-        "Adaptability",
-        "Analytical Thinking",
-        "Problem Solving",
-        "Detail-Oriented Analysis",
-        "Creative Problem-Solving",
-        "Team Leadership"
-      ],
-      "order": 4
+      "order": 7
     }
   ],
   "activities": [
@@ -428,34 +644,99 @@
       "order": 1
     },
     {
-      "title": "Student Scientific Communications Session - Specialty Didactics",
-      "period": "May 2023",
-      "description": "Presented academic research paper titled \"From Play to Learning: Transforming Playful Activities into Educational Experiences\" at university-level scientific communications session.",
-      "order": 2
-    },
-    {
       "title": "Cisco Networking Academy WEB101 Certification",
       "period": "October 2022 - January 2023",
       "description": "Completed comprehensive web development certification program covering fundamental and advanced web technologies.",
-      "order": 3
+      "order": 2
     },
     {
       "title": "Rust Programming Language Workshop",
       "period": "November 2022",
       "description": "Professional development workshop conducted by IP Workshop and NXP focusing on systems programming with Rust language.",
-      "order": 4
+      "order": 3
     },
     {
       "title": "Community Service - Romanian Youth Forum (FTR)",
       "period": "August 2020 – April 2021",
       "description": "Volunteer coordinator and active participant in youth development programs and community outreach initiatives.",
-      "order": 5
+      "order": 4
     },
     {
       "title": "National Computer and Information Technology Olympiad",
       "period": "May 2019",
       "description": "Qualified for National Stage competition, demonstrating exceptional programming abilities and advanced problem-solving skills in competitive programming environment.",
-      "order": 6
+      "order": 5
+    }
+  ],
+  "research": [
+    {
+      "title": "Augmenting or Replacing the Learner? Trust–Reliance–Competence Profiles of Computing Students Using LLM Assistants",
+      "venue": "ICAITE 2026",
+      "kind": "Conference",
+      "period": "Dec 2026",
+      "description": "Co-authored paper accepted for publication and presentation at the 3rd International Conference on Artificial Intelligence and Teacher Education (ICAITE 2026, Nagasaki, Japan), analysing how computing students trust and rely on LLM assistants and what this means for their competence development.",
+      "links": [
+        {
+          "label": "Conference",
+          "url": "https://www.icaite.net/"
+        }
+      ],
+      "order": 0
+    },
+    {
+      "title": "From Rule-Based to Example-Driven NLQ: A Schema-Aware Query Builder for HR Information Systems",
+      "venue": "BIS 2026",
+      "kind": "Conference",
+      "period": "Jun 2026",
+      "description": "Conference paper and presentation at the 26th International Conference on Business Information Systems (SciBO-SEED Track).",
+      "links": [
+        {
+          "label": "Programme",
+          "url": "https://bisconf.org/2026/conference-programme/#scibo2"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "title": "Problematic Social Media Use and Mental Health (PSMU)",
+      "venue": "Student Scientific Communications Session (SCSS), UNSTPB",
+      "kind": "Presentation",
+      "period": "May 2026",
+      "description": "Co-authored mixed-methods pilot study combining a PRISMA systematic review, an ML pipeline on a Kaggle dataset and an empirical Bergen Scale questionnaire (N=41 UNSTPB students). Semi-finalist (Stage II) at the Student Scientific Communications Session, 19 May 2026, POLITEHNICA Bucharest.",
+      "links": [],
+      "order": 2
+    },
+    {
+      "title": "Artificial Intelligence in Education: Implications for the Academic Quality of Future Employees",
+      "venue": "Scientific Bulletin of UPB, Series C",
+      "kind": "Publication",
+      "period": "Nov 2024 – Jan 2025",
+      "description": "Co-authored research analyzing the integration of AI tools in higher education and their long-term impact on workforce competency. Evaluated pedagogical shift requirements to maintain academic integrity and quality for future engineering graduates. Correlated AI-driven educational models with the evolving technical demands of the IT industry.",
+      "links": [
+        {
+          "label": "Publication",
+          "url": "https://www.scientificbulletin.upb.ro/static/pdfs/C_1_16280_C-tin%20Boiangiu_pag.pdf"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "title": "From Play to Learning: Transforming Playful Activities into Educational Experiences",
+      "venue": "Student Scientific Communications Session (SCSS)",
+      "kind": "Presentation",
+      "period": "May 2023",
+      "description": "Academic presentation focusing on innovative pedagogical approaches integrating active learning methodologies.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://github.com/ClaudiaA18/SNCSS-Sesiunea-Nationala-de-Comunicari-Stiintifice-Studentesti/blob/main/2023/De%20la%20joc%20la%20%C3%AEnv%C4%83%C8%9Bare%20transformarea%20activit%C4%83%C8%9Bilor%20ludice%20%C3%AEn%20experien%C8%9Be%20educative.pdf"
+        },
+        {
+          "label": "Programme (page 8)",
+          "url": "https://docs.upb.ro/wp-content/uploads/2023/05/16_DFCD-SSU_SCSS_2023.pdf"
+        }
+      ],
+      "order": 4
     }
   ]
 }

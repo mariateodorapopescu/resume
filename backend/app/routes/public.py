@@ -43,6 +43,7 @@ def resume():
         featured_projects=_sorted("projects", {**VISIBLE, "featured": True}),
         skills=_sorted("skills"),
         activities=_sorted("activities"),
+        research=_sorted("research"),
     )
 
 

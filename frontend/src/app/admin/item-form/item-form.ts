@@ -23,6 +23,10 @@ import { FieldDef, fromFormValues, toFormValues } from '../fields';
               <label [for]="id(f)">{{ f.label }}</label>
               <textarea [id]="id(f)" rows="6" [name]="f.key" [ngModel]="values()[f.key]" (ngModelChange)="set(f.key, $event)"></textarea>
             }
+            @case ('links') {
+              <label [for]="id(f)">{{ f.label }}</label>
+              <textarea [id]="id(f)" rows="6" [name]="f.key" [ngModel]="values()[f.key]" (ngModelChange)="set(f.key, $event)"></textarea>
+            }
             @default {
               <label [for]="id(f)">{{ f.label }}@if (f.required) { * }</label>
               <input [id]="id(f)" [type]="f.type === 'number' ? 'number' : f.type === 'url' ? 'url' : 'text'" [name]="f.key"

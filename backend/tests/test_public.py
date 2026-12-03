@@ -1,8 +1,10 @@
 def test_resume_contains_cv_content(client, seeded):
     data = client.get("/api/resume").get_json()
     assert data["profile"]["name"] == "Maria-Teodora Popescu"
-    assert data["education"][0]["institution"] == "University POLITEHNICA of Bucharest"
-    assert len(data["featured_projects"]) == 11  # toate proiectele din CV sunt evidențiate
+    assert data["education"][0]["degree"] == "Master's Degree in E-Government"  # cel mai recent primul
+    assert data["education"][1]["details"].startswith("Overall GPA")
+    assert len(data["featured_projects"]) == 15  # toate proiectele din CV sunt evidențiate
+    assert data["experience"][0]["role"] == "Teaching Assistant"
     assert [s["order"] for s in data["skills"]] == sorted(s["order"] for s in data["skills"])
 
 
@@ -13,6 +15,21 @@ def test_projects_include_public_github_repos_without_duplicates(client, seeded)
     assert "orareeee" in names
     # repo-ul de profil e importat, dar ascuns
     assert "mariateodorapopescu" not in names
+
+
+def test_resume_has_research_with_links(client, seeded):
+    research = client.get("/api/resume").get_json()["research"]
+    assert len(research) == 5
+    assert research[0]["venue"] == "ICAITE 2026"
+    assert research[0]["links"][0]["url"].startswith("https://")
+
+
+def test_new_cv_projects_are_linked_to_their_repos(client, seeded):
+    p = client.get("/api/projects/skincare-recommender-system").get_json()
+    assert p["github"]["name"] == "sr_cosmetice"
+    data = client.get("/api/projects?per_page=60").get_json()
+    names = [x["github"]["name"] for x in data["items"] if x.get("github")]
+    assert names.count("sr_cosmetice") == 1 and names.count("askmeanything") == 1
 
 
 def test_cv_project_is_merged_with_its_repo(client, seeded):

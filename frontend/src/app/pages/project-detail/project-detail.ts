@@ -66,6 +66,7 @@ import { Project } from '../../core/models';
         <div class="links">
           @if (p.repo_url) { <a class="btn" [href]="p.repo_url" target="_blank" rel="noopener">Repository</a> }
           @if (p.demo_url) { <a class="btn ghost" [href]="p.demo_url" target="_blank" rel="noopener">Live demo</a> }
+          @for (l of p.links ?? []; track l.url) { <a class="btn ghost" [href]="l.url" target="_blank" rel="noopener">{{ l.label }}</a> }
         </div>
       </article>
     } @else {
@@ -83,7 +84,7 @@ import { Project } from '../../core/models';
     .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9em; margin-bottom: 14px; }
     .facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 10px 0 16px; font-size: 0.95em; }
     .facts dt { color: var(--muted); }
-    .links { display: flex; gap: 10px; margin-top: 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
   `,
 })
 export class ProjectDetail {

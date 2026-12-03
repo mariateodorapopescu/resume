@@ -31,6 +31,12 @@ class Contact(Strict):
         return v
 
 
+class Link(Strict):
+    """Un link cu etichetă (ex. „Google Colab”, „Documentation”, „Paper”)."""
+    label: str = Field(min_length=1, max_length=80)
+    url: HttpUrl
+
+
 class Profile(Strict):
     name: str = Field(min_length=1, max_length=120)
     tagline: str = Field(default="", max_length=200)
@@ -66,6 +72,7 @@ class Project(Strict):
     highlights: list[str] = []
     repo_url: Url = None
     demo_url: Url = None
+    links: list[Link] = []
     source: Literal["cv", "github", "manual"] = "manual"
     featured: bool = False
     hidden: bool = False
@@ -86,6 +93,7 @@ class Education(Strict):
     institution: str = Field(min_length=1, max_length=200)
     degree: str = Field(default="", max_length=200)
     period: str = Field(default="", max_length=60)
+    details: str = Field(default="", max_length=300)
     coursework: list[str] = []
     order: int = 0
 
@@ -103,12 +111,24 @@ class Activity(Strict):
     order: int = 0
 
 
+class Research(Strict):
+    """O lucrare, o prezentare sau o publicație."""
+    title: str = Field(min_length=1, max_length=300)
+    venue: str = Field(default="", max_length=300)
+    kind: str = Field(default="", max_length=60)  # ex. Conference, Publication, Presentation
+    period: str = Field(default="", max_length=60)
+    description: str = Field(default="", max_length=3000)
+    links: list[Link] = []
+    order: int = 0
+
+
 SCHEMAS = {
     "projects": Project,
     "experience": Experience,
     "education": Education,
     "skills": SkillGroup,
     "activities": Activity,
+    "research": Research,
 }
 
 

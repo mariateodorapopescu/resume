@@ -4,7 +4,7 @@ Vechiul CV dintr-un singur `index.html`, transformat într-o aplicație web ca c
 
 - **frontend** separat (Angular) — ce vede vizitatorul;
 - **backend** separat (Flask, Python) — un API JSON;
-- **bază de date** MongoDB — tot conținutul (profil, educație, experiență, proiecte, competențe, activități);
+- **bază de date** MongoDB — tot conținutul (profil, educație, experiență, proiecte, competențe, cercetare, activități);
 - **panou de administrare** cu login — editezi conținutul fără să atingi codul;
 - **import automat din GitHub** — toate repo-urile tale **publice** devin proiecte;
 - **teste** automate (backend + frontend) și **Docker** (pornești totul cu o comandă).
@@ -118,7 +118,7 @@ Detalii despre arhitectură și de ce am ales fiecare lucru: [docs/ARHITECTURA.m
 | PUT | `/api/admin/profile` | profilul |
 | POST | `/api/admin/github/sync` | importă repo-urile publice din GitHub |
 
-Colecțiile: `projects`, `experience`, `education`, `skills`, `activities`.
+Colecțiile: `projects`, `experience`, `education`, `skills`, `activities`, `research`.
 
 ## 7. Importul din GitHub
 

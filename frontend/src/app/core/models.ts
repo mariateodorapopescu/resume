@@ -7,6 +7,11 @@ export interface Contact {
   url: string;
 }
 
+export interface Link {
+  label: string;
+  url: string;
+}
+
 export interface Profile {
   name: string;
   tagline: string;
@@ -42,6 +47,7 @@ export interface Project {
   highlights?: string[];
   repo_url: string | null;
   demo_url: string | null;
+  links?: Link[];
   source: 'cv' | 'github' | 'manual';
   featured: boolean;
   hidden: boolean;
@@ -64,6 +70,7 @@ export interface Education {
   institution: string;
   degree: string;
   period: string;
+  details: string;
   coursework: string[];
   order: number;
 }
@@ -83,6 +90,17 @@ export interface Activity {
   order: number;
 }
 
+export interface Research {
+  id: string;
+  title: string;
+  venue: string;
+  kind: string;
+  period: string;
+  description: string;
+  links: Link[];
+  order: number;
+}
+
 export interface Resume {
   profile: Profile;
   education: Education[];
@@ -90,6 +108,7 @@ export interface Resume {
   featured_projects: Project[];
   skills: SkillGroup[];
   activities: Activity[];
+  research: Research[];
 }
 
 export interface Page<T> {
@@ -113,7 +132,7 @@ export interface ProjectQuery {
   per_page?: number;
 }
 
-export type CollectionName = 'projects' | 'experience' | 'education' | 'skills' | 'activities';
+export type CollectionName = 'projects' | 'experience' | 'education' | 'skills' | 'activities' | 'research';
 
 export interface SyncReport {
   created: string[];
