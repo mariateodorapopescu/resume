@@ -8,7 +8,7 @@ import os
 
 class Config:
     # Adresa bazei de date MongoDB și numele bazei
-    MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27017")
+    MONGO_URI = os.environ.get("MONGO_URI", "mongodb://localhost:27027")
     MONGO_DB = os.environ.get("MONGO_DB", "portofoliu")
 
     # Cheia cu care semnăm token-urile JWT. TREBUIE schimbată în producție.

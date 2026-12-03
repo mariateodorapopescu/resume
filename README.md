@@ -28,7 +28,7 @@ docker compose exec backend flask seed           # importă CV-ul și proiectele
 docker compose exec backend flask github-sync    # opțional: aduce repo-urile la zi din GitHub
 ```
 
-Deschide **http://localhost:8080**. Administrarea e la **http://localhost:8080/admin**.
+Deschide **http://localhost:8484**. Administrarea e la **http://localhost:8484/admin**.
 
 Oprire: `docker compose down` (datele rămân în volumul `mongo-data`).
 
@@ -47,23 +47,25 @@ Comanda îți afișează o linie `ADMIN_PASSWORD_HASH='scrypt:...'`. Copiaz-o î
 
 ## 3. Rulare pentru dezvoltare (fără Docker pentru cod)
 
-Ai nevoie de Python 3.11+, Node 22+ și un MongoDB (cel mai simplu: `docker run -d -p 27017:27017 --name mongo mongo:8`).
+Ai nevoie de Python 3.11+, Node 22+ și un MongoDB (cel mai simplu: `docker run -d -p 27027:27017 --name portofoliu-mongo mongo:8`).
 
 ```bash
-# terminal 1 — backend (http://localhost:5000)
+# terminal 1 — backend (http://localhost:5100)
 cd backend
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 flask --app wsgi seed
-flask --app wsgi run --debug
+flask --app wsgi run --debug --port 5100
 
-# terminal 2 — frontend (http://localhost:4200)
+# terminal 2 — frontend (http://localhost:4400)
 cd frontend
 npm install
 npm start
 ```
 
-`npm start` folosește `proxy.conf.json`: orice cerere către `/api` ajunge la Flask pe portul 5000.
+`npm start` folosește `proxy.conf.json`: orice cerere către `/api` ajunge la Flask pe portul 5100.
+
+**Porturi folosite pe calculator:** 8484 (site-ul din Docker), 4400 (Angular în dezvoltare), 5100 (Flask în dezvoltare), 27027 (Mongo în dezvoltare). Am evitat 80, 3000, 3100, 3200, 4200, 4321, 5434, 8080, 8081, 8090 și 8787, folosite de alte proiecte.
 
 ## 4. Teste
 

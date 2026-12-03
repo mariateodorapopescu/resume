@@ -18,7 +18,7 @@ Browser ──► Nginx (frontend) ──► /api/... ──► Flask (backend) 
                └─ fișierele Angular gata construite└─ GitHub API (la sincronizare)
 ```
 
-1. **Browserul** cere `http://localhost:8080/`. Nginx îi dă aplicația Angular (HTML + JS + CSS).
+1. **Browserul** cere `http://localhost:8484/`. Nginx îi dă aplicația Angular (HTML + JS + CSS).
 2. Angular pornește și cere datele: `GET /api/resume`.
 3. Nginx vede că adresa începe cu `/api/` și trimite cererea la **Flask**.
 4. Flask citește din **MongoDB** și răspunde cu JSON.

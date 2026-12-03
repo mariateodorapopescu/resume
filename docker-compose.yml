@@ -27,7 +27,7 @@ services:
     build: ./frontend
     restart: unless-stopped
     ports:
-      - "8080:80"                  # site-ul: http://localhost:8080
+      - "8484:80"                  # site-ul: http://localhost:8484 (în container nginx ascultă pe 80)
     depends_on:
       - backend
 
