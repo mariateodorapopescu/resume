@@ -4,6 +4,8 @@ def test_resume_contains_cv_content(client, seeded):
     assert data["profile"]["cv_pdf"].endswith(".pdf")
     assert data["education"][0]["degree"] == "Master's Degree in E-Government"  # cel mai recent primul
     assert data["education"][1]["details"].startswith("Overall GPA")
+    assert data["education"][0]["faculty"] == "Faculty of Automatic Control and Computers"
+    assert data["featured_projects"][0]["slug"] == "leave-management-system"  # ordinea din CV-ul vechi
     assert len(data["featured_projects"]) == 15  # toate proiectele din CV sunt evidențiate
     assert data["experience"][0]["role"] == "Teaching Assistant"
     assert [s["order"] for s in data["skills"]] == sorted(s["order"] for s in data["skills"])

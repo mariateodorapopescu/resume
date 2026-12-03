@@ -14,6 +14,8 @@
   box-shadow: 0 6px 20px rgba(73, 80, 87, 0.3); }
 .education h3 { color: #fff; font-size: 1.6em; margin-bottom: 12px; }
 .education p { opacity: 0.9; }
+.education .institution { font-weight: 600; opacity: 1; }
+.education .period { font-style: italic; margin-top: 6px; }
 .coursework { background: rgba(255, 255, 255, 0.1); border-radius: 6px; padding: 20px; margin-top: 25px; }
 
 .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }

@@ -29,9 +29,14 @@
       <h2 class="section-title" id="h-education">Education</h2>
       @for (e of r.education; track e.id) {
         <div class="education">
-          <h3>{{ e.institution }}</h3>
-          <p>{{ e.degree }}</p>
-          <p>{{ e.period }}</p>
+          <h3>{{ e.degree || e.institution }}</h3>
+          @if (e.degree) {
+            <p class="institution">{{ e.institution }}</p>
+          }
+          @if (e.faculty) {
+            <p>{{ e.faculty }}</p>
+          }
+          <p class="period">{{ e.period }}</p>
           @if (e.details) {
             <p class="details">{{ e.details }}</p>
           }

@@ -92,6 +92,7 @@ class Experience(Strict):
 
 class Education(Strict):
     institution: str = Field(min_length=1, max_length=200)
+    faculty: str = Field(default="", max_length=200)
     degree: str = Field(default="", max_length=200)
     period: str = Field(default="", max_length=60)
     details: str = Field(default="", max_length=300)

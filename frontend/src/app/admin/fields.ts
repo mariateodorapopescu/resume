@@ -40,8 +40,9 @@ export const FIELDS: Record<CollectionName, FieldDef[]> = {
     { key: 'order', label: 'Ordine', type: 'number' },
   ],
   education: [
-    { key: 'institution', label: 'Instituție', type: 'text', required: true },
     { key: 'degree', label: 'Diplomă', type: 'text' },
+    { key: 'institution', label: 'Instituție', type: 'text', required: true },
+    { key: 'faculty', label: 'Facultate', type: 'text' },
     { key: 'period', label: 'Perioadă', type: 'text' },
     { key: 'details', label: 'Detalii', type: 'text', hint: 'ex: medie, notă licență' },
     { key: 'coursework', label: 'Cursuri relevante', type: 'list', hint: 'separate prin virgulă' },
@@ -73,7 +74,7 @@ export const FIELDS: Record<CollectionName, FieldDef[]> = {
 export const LABEL_KEY: Record<CollectionName, string> = {
   projects: 'title',
   experience: 'role',
-  education: 'institution',
+  education: 'degree',
   skills: 'name',
   activities: 'title',
   research: 'title',

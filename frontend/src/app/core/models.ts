@@ -69,6 +69,7 @@ export interface Experience {
 export interface Education {
   id: string;
   institution: string;
+  faculty: string;
   degree: string;
   period: string;
   details: string;
