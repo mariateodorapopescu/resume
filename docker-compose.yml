@@ -1,0 +1,35 @@
+# Pornește toată aplicația cu o singură comandă: docker compose up --build
+# Servicii: baza de date (mongo), API-ul (backend), site-ul (frontend).
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db        # datele rămân și după oprirea containerului
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # portul NU e expus în afară: doar backend-ul vorbește cu baza de date
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    ports:
+      - "8080:80"                  # site-ul: http://localhost:8080
+    depends_on:
+      - backend
+
+volumes:
+  mongo-data:

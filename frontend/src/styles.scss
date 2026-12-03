@@ -1,0 +1,174 @@
+// Stilurile globale. Fiecare componentă are în plus stilurile ei mici.
+@use 'styles/tokens';
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-serif);
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--page-bg);
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-serif); color: var(--ink); font-weight: 400; }
+a { color: var(--slate); }
+img { max-width: 100%; display: block; }
+
+:focus-visible { outline: 2px solid var(--slate); outline-offset: 3px; }
+
+.container { max-width: var(--container); margin: 0 auto; padding: 30px; }
+
+// ---- carduri și secțiuni ----
+.panel {
+  background: var(--paper);
+  backdrop-filter: blur(15px);
+  border-radius: var(--radius);
+  padding: 45px;
+  margin-bottom: 35px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: box-shadow var(--ease);
+  &:hover { box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12); }
+}
+
+.section-title {
+  font-size: 2.2em;
+  margin-bottom: 40px;
+  text-align: center;
+  position: relative;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  &::after {
+    content: '';
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, #495057, #6c757d);
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.card {
+  background: var(--paper-soft);
+  border-radius: 6px;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-left: 4px solid var(--slate);
+  transition: all var(--ease);
+  &:hover { transform: translateX(8px); box-shadow: var(--shadow-hover); background: var(--paper-soft-hover); }
+}
+
+.card-title {
+  font-size: 1.5em;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card-date { font-size: 0.9rem; color: var(--muted); font-style: italic; }
+
+.mono-chip {
+  color: var(--slate);
+  font-size: 0.95em;
+  font-family: var(--font-mono);
+  background: rgba(248, 249, 250, 0.6);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.prose { color: var(--slate); font-size: 1.05em; line-height: 1.8; text-align: justify; }
+.prose ul { padding-left: 25px; margin-top: 15px; }
+.prose li { margin-bottom: 10px; }
+.prose li::marker { color: var(--muted); }
+
+.tag {
+  display: inline-block;
+  background: var(--accent-gradient);
+  color: #fff;
+  padding: 6px 13px;
+  border-radius: var(--radius-sm);
+  font-size: 0.85em;
+  font-family: var(--font-mono);
+  transition: all 0.3s ease;
+  &:hover { background: var(--accent-gradient-dark); transform: scale(1.05); }
+}
+.tags { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent-gradient-dark);
+  color: #fff;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-size: 0.9em;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  &:hover:not(:disabled) { background: linear-gradient(135deg, #000 0%, #212529 100%); transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+  &.ghost { background: transparent; color: var(--slate); border: 1px solid var(--border); }
+  &.ghost:hover:not(:disabled) { background: var(--slate); color: #fff; }
+  &.danger { background: var(--danger); }
+  &.small { padding: 5px 11px; font-size: 0.8em; }
+}
+
+.muted { color: var(--muted); }
+.center { text-align: center; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+// ---- formulare (admin, filtre) ----
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.field label { font-size: 0.9em; color: var(--slate); }
+.field small { color: var(--muted); font-size: 0.8em; }
+input[type='text'], input[type='search'], input[type='password'], input[type='number'], input[type='url'], select, textarea {
+  font: inherit;
+  font-size: 0.95em;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--text);
+  width: 100%;
+}
+textarea { min-height: 90px; resize: vertical; }
+
+.alert { padding: 12px 16px; border-radius: var(--radius-sm); margin-bottom: 16px; font-size: 0.95em; }
+.alert.error { background: #f8e9e9; color: var(--danger); border: 1px solid #e7c6c6; }
+.alert.ok { background: #e8f3ed; color: var(--success); border: 1px solid #c7e2d3; }
+
+// ---- animația de apariție la derulare (vezi RevealDirective) ----
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { transition: none !important; animation: none !important; }
+}
+
+@media (max-width: 768px) {
+  .container { padding: 15px; }
+  .panel { padding: 25px; }
+  .card-title { flex-direction: column; align-items: flex-start; }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  .no-print { display: none !important; }
+  .panel { box-shadow: none; border: 1px solid #ddd; }
+  .reveal { opacity: 1; transform: none; }
+  .card { break-inside: avoid; }
+}

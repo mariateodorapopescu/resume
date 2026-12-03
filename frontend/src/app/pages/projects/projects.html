@@ -1,0 +1,60 @@
+<section class="panel" aria-labelledby="h-all">
+  <h1 class="section-title" id="h-all">All Projects</h1>
+
+  <form class="filters no-print" role="search" (submit)="$event.preventDefault()">
+    <label class="visually-hidden" for="q">Search</label>
+    <input id="q" type="search" placeholder="Search title, technology, topic…" [ngModel]="query().q" name="q"
+      (ngModelChange)="onSearch($event)" />
+
+    <label class="visually-hidden" for="language">Language</label>
+    <select id="language" name="language" [ngModel]="query().language" (ngModelChange)="update({ language: $event })">
+      <option value="">All languages</option>
+      @for (l of languages(); track l.name) {
+        <option [value]="l.name">{{ l.name }} ({{ l.count }})</option>
+      }
+    </select>
+
+    <label class="visually-hidden" for="source">Source</label>
+    <select id="source" name="source" [ngModel]="query().source" (ngModelChange)="update({ source: $event })">
+      <option value="">CV + GitHub</option>
+      <option value="cv">From my CV</option>
+      <option value="github">From GitHub</option>
+      <option value="manual">Added manually</option>
+    </select>
+
+    <label class="visually-hidden" for="sort">Sort</label>
+    <select id="sort" name="sort" [ngModel]="query().sort" (ngModelChange)="update({ sort: $event })">
+      <option value="order">Highlighted first</option>
+      <option value="recent">Recently updated</option>
+      <option value="name">By name</option>
+    </select>
+  </form>
+
+  <p class="summary muted" aria-live="polite">
+    @if (loading()) {
+      Loading…
+    } @else {
+      {{ total() }} {{ total() === 1 ? 'project' : 'projects' }}
+    }
+  </p>
+
+  @if (error(); as err) {
+    <p class="alert error">{{ err }}</p>
+  }
+
+  @for (p of items(); track p.id) {
+    <app-project-card [project]="p" />
+  } @empty {
+    @if (!loading()) {
+      <p class="center muted">No projects match these filters.</p>
+    }
+  }
+
+  @if (pages() > 1) {
+    <nav class="pager no-print" aria-label="Pagination">
+      <button class="btn ghost small" type="button" [disabled]="query().page <= 1" (click)="update({ page: query().page - 1 })">← Previous</button>
+      <span class="muted">Page {{ query().page }} of {{ pages() }}</span>
+      <button class="btn ghost small" type="button" [disabled]="query().page >= pages()" (click)="update({ page: query().page + 1 })">Next →</button>
+    </nav>
+  }
+</section>

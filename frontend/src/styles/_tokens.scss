@@ -1,0 +1,27 @@
+// Culorile, fonturile și spațierile într-un singur loc („design tokens”).
+// Sunt luate din vechiul tău index.html, ca aspectul să rămână același.
+:root {
+  --ink: #212529;          // titluri
+  --text: #2c2c2c;         // text normal
+  --slate: #495057;        // accent principal
+  --muted: #6c757d;        // text secundar
+  --paper: rgba(255, 255, 255, 0.95);
+  --paper-soft: linear-gradient(135deg, rgba(248, 249, 250, 0.8) 0%, rgba(233, 236, 239, 0.8) 100%);
+  --paper-soft-hover: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 249, 250, 0.9) 100%);
+  --accent-gradient: linear-gradient(135deg, #495057 0%, #6c757d 100%);
+  --accent-gradient-dark: linear-gradient(135deg, #212529 0%, #495057 100%);
+  --page-bg: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  --border: rgba(108, 117, 125, 0.2);
+  --danger: #a33a3a;
+  --success: #2f6b4f;
+
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-mono: 'Courier New', 'Monaco', monospace;
+
+  --radius: 8px;
+  --radius-sm: 4px;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.12);
+  --container: 1100px;
+  --ease: 0.4s ease;
+}

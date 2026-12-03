@@ -1,0 +1,12 @@
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 2000; background: #fff; padding: 8px 12px; }
+.topnav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 0; }
+.brand { font-size: 1.1em; color: var(--ink); text-decoration: none; letter-spacing: 1px; }
+.links { display: flex; gap: 20px; }
+.links a { color: var(--muted); text-decoration: none; font-family: var(--font-mono); font-size: 0.9em; padding: 4px 0; border-bottom: 2px solid transparent; }
+.links a.active, .links a:hover { color: var(--ink); border-bottom-color: var(--slate); }
+.main { display: block; }
+.footer { text-align: center; padding-top: 0; font-size: 0.85em; }
+.shapes { position: fixed; inset: 0; pointer-events: none; z-index: -1; }
+.shapes span { position: absolute; background: rgba(108, 117, 125, 0.05); border-radius: 50%; animation: float 8s ease-in-out infinite; }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(0); opacity: 0.3; } 50% { transform: translateY(-30px) rotate(180deg); opacity: 0.6; } }

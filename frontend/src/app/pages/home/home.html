@@ -1,0 +1,109 @@
+@if (error(); as err) {
+  <div class="panel"><p class="alert error">{{ err }}</p></div>
+} @else if (resume(); as r) {
+  <header class="panel hero">
+    @if (r.profile.photo) {
+      <img class="avatar" [src]="r.profile.photo" [alt]="r.profile.name" width="120" height="120" />
+    }
+    <h1 class="name">{{ r.profile.name }}</h1>
+    <p class="tagline">{{ r.profile.tagline }}</p>
+    @if (r.profile.about) {
+      <p class="about">{{ r.profile.about }}</p>
+    }
+    <nav class="contacts" aria-label="Contact">
+      @for (c of r.profile.contacts; track c.url) {
+        <a class="contact" [href]="c.url" [attr.target]="c.url.startsWith('http') ? '_blank' : null" rel="noopener">
+          <span aria-hidden="true">{{ icons[c.kind] }}</span> {{ c.label }}
+        </a>
+      }
+    </nav>
+  </header>
+
+  @if (r.education.length) {
+    <section class="panel" appReveal id="education" aria-labelledby="h-education">
+      <h2 class="section-title" id="h-education">Education</h2>
+      @for (e of r.education; track e.id) {
+        <div class="education">
+          <h3>{{ e.institution }}</h3>
+          <p>{{ e.degree }}</p>
+          <p>{{ e.period }}</p>
+          @if (e.coursework.length) {
+            <div class="coursework">
+              <strong>Relevant Coursework</strong>
+              <p>{{ e.coursework.join(', ') }}</p>
+            </div>
+          }
+        </div>
+      }
+    </section>
+  }
+
+  @if (r.experience.length) {
+    <section class="panel" appReveal id="experience" aria-labelledby="h-experience">
+      <h2 class="section-title" id="h-experience">Professional Experience</h2>
+      @for (x of r.experience; track x.id) {
+        <article class="card" appReveal>
+          <h3 class="card-title">{{ x.role }} <span class="card-date">{{ x.period }}</span></h3>
+          @if (x.organization) {
+            <div class="mono-chip">{{ x.organization }}</div>
+          }
+          <div class="prose">
+            @if (x.description) {
+              <p>{{ x.description }}</p>
+            }
+            @if (x.highlights.length) {
+              <ul>
+                @for (h of x.highlights; track $index) {
+                  <li>{{ h }}</li>
+                }
+              </ul>
+            }
+          </div>
+        </article>
+      }
+    </section>
+  }
+
+  <section class="panel" appReveal id="projects" aria-labelledby="h-projects">
+    <h2 class="section-title" id="h-projects">Research &amp; Development Projects</h2>
+    @for (p of r.featured_projects; track p.id) {
+      <app-project-card [project]="p" [detailed]="true" />
+    }
+    <p class="center no-print">
+      <a class="btn" routerLink="/projects">See all projects from GitHub →</a>
+    </p>
+  </section>
+
+  @if (r.skills.length) {
+    <section class="panel" appReveal id="skills" aria-labelledby="h-skills">
+      <h2 class="section-title" id="h-skills">Technical Competencies</h2>
+      <div class="skills-grid">
+        @for (g of r.skills; track g.id) {
+          <div class="skill-group" appReveal>
+            <h3>{{ g.name }}</h3>
+            <div class="tags center-tags">
+              @for (s of g.items; track s) {
+                <span class="tag">{{ s }}</span>
+              }
+            </div>
+          </div>
+        }
+      </div>
+    </section>
+  }
+
+  @if (r.activities.length) {
+    <section class="panel" appReveal id="activities" aria-labelledby="h-activities">
+      <h2 class="section-title" id="h-activities">Professional Development &amp; Extracurricular Activities</h2>
+      @for (a of r.activities; track a.id) {
+        <div class="activity" appReveal>
+          <h3>{{ a.title }}</h3>
+          <span class="card-date">{{ a.period }}</span>
+          <p class="prose">{{ a.description }}</p>
+        </div>
+      }
+    </section>
+  }
+} @else {
+  <div class="panel center muted" aria-live="polite">Loading…</div>
+}

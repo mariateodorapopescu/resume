@@ -1,0 +1,4 @@
+# Dependențe doar pentru dezvoltare și teste
+-r requirements.txt
+pytest==8.4.2
+mongomock==4.3.0

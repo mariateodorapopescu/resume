@@ -1,0 +1,22 @@
+<a class="skip" href="#main">Skip to content</a>
+<app-scroll-chrome />
+<div class="shapes no-print" aria-hidden="true">
+  <span style="width: 80px; height: 80px; top: 10%; left: 5%"></span>
+  <span style="width: 120px; height: 120px; top: 60%; left: 88%; animation-delay: 2s"></span>
+  <span style="width: 60px; height: 60px; top: 85%; left: 12%; animation-delay: 4s"></span>
+  <span style="width: 100px; height: 100px; top: 25%; left: 80%; animation-delay: 6s"></span>
+</div>
+
+<nav class="topnav no-print container" aria-label="Main">
+  <a routerLink="/" class="brand">M-T. Popescu</a>
+  <div class="links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">CV</a>
+    <a routerLink="/projects" routerLinkActive="active">Projects</a>
+  </div>
+</nav>
+
+<main id="main" class="container">
+  <router-outlet />
+</main>
+
+<footer class="container footer muted no-print">© {{ year }} Maria-Teodora Popescu</footer>

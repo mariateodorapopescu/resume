@@ -1,0 +1,109 @@
+<section class="panel">
+  <div class="top">
+    <h1>Administrare</h1>
+    <div class="top-actions">
+      <a class="btn ghost small" routerLink="/">Vezi site-ul</a>
+      <button class="btn ghost small" type="button" (click)="auth.logout()">Ieșire</button>
+    </div>
+  </div>
+
+  <nav class="tabs" role="tablist">
+    @for (t of tabs; track t.id) {
+      <button type="button" role="tab" [attr.aria-selected]="tab() === t.id" [class.active]="tab() === t.id" (click)="open(t.id)">
+        {{ t.label }}
+      </button>
+    }
+  </nav>
+
+  @if (message(); as m) {
+    <p class="alert" [class.ok]="m.kind === 'ok'" [class.error]="m.kind === 'error'" role="status">{{ m.text }}</p>
+  }
+
+  @if (tab() === 'profile') {
+    @if (profile(); as p) {
+      <form (ngSubmit)="saveProfile()">
+        <div class="field"><label for="pn">Nume</label>
+          <input id="pn" type="text" name="name" [ngModel]="p.name" (ngModelChange)="updateProfile('name', $event)" /></div>
+        <div class="field"><label for="pt">Descriere scurtă (sub nume)</label>
+          <input id="pt" type="text" name="tagline" [ngModel]="p.tagline" (ngModelChange)="updateProfile('tagline', $event)" /></div>
+        <div class="field"><label for="pa">Despre mine</label>
+          <textarea id="pa" name="about" [ngModel]="p.about" (ngModelChange)="updateProfile('about', $event)"></textarea></div>
+        <div class="field"><label for="pp">Fotografie</label>
+          <input id="pp" type="text" name="photo" [ngModel]="p.photo" (ngModelChange)="updateProfile('photo', $event)" />
+          <small>calea imaginii din frontend/public, ex: assets/itsme.jpg</small></div>
+        <div class="field"><label for="pg">Utilizator GitHub</label>
+          <input id="pg" type="text" name="github_username" [ngModel]="p.github_username" (ngModelChange)="updateProfile('github_username', $event)" /></div>
+        <div class="field"><label for="pc">Contacte</label>
+          <textarea id="pc" rows="5" name="contacts" [ngModel]="contactsText()" (ngModelChange)="contactsText.set($event)"></textarea>
+          <small>câte unul pe rând: tip | text afișat | link. Tipuri: phone, email, linkedin, github, website, other</small></div>
+        <button class="btn" type="submit" [disabled]="busy()">Salvează profilul</button>
+      </form>
+    }
+  } @else {
+    <div class="toolbar">
+      <button class="btn" type="button" (click)="editing.set('new')">+ Adaugă</button>
+      @if (tab() === 'projects') {
+        <button class="btn ghost" type="button" [disabled]="busy()" (click)="syncGithub()">
+          {{ busy() ? 'Se sincronizează…' : 'Sincronizează cu GitHub' }}
+        </button>
+        <input type="search" placeholder="Caută în listă…" [ngModel]="filter()" (ngModelChange)="filter.set($event)" name="filter" aria-label="Caută" />
+      }
+    </div>
+
+    @if (sync(); as s) {
+      <p class="alert ok">
+        GitHub: {{ s.total_public }} repo-uri publice. Noi: {{ s.created.length }}{{ s.created.length ? ' (' + s.created.join(', ') + ')' : '' }}.
+        Actualizate: {{ s.updated.length }}. Proiectele noi sunt adăugate ne-evidențiate; bifează „Evidențiat” la cele pe care le vrei pe prima pagină.
+      </p>
+    }
+
+    @if (editing() === 'new') {
+      <app-item-form [fields]="fields[collection()]" [busy]="busy()" (save)="save($event)" (cancel)="editing.set(null)" />
+    }
+
+    @if (tab() === 'projects') {
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Titlu</th><th>Sursă</th><th>Limbaj</th><th>Evidențiat</th><th>Ascuns</th><th></th></tr>
+          </thead>
+          <tbody>
+            @for (item of visibleItems(); track item.id) {
+              <tr [class.dim]="item['hidden']">
+                <td>{{ label(item) }}</td>
+                <td><span class="pill">{{ item['source'] }}</span></td>
+                <td>{{ language(item) }}</td>
+                <td><input type="checkbox" [checked]="item['featured']" (change)="flag(item, 'featured', $any($event.target).checked)" [attr.aria-label]="'Evidențiat: ' + label(item)" /></td>
+                <td><input type="checkbox" [checked]="item['hidden']" (change)="flag(item, 'hidden', $any($event.target).checked)" [attr.aria-label]="'Ascuns: ' + label(item)" /></td>
+                <td class="row-actions">
+                  <button class="btn small ghost" type="button" (click)="editing.set(item)">Editează</button>
+                  <button class="btn small danger" type="button" (click)="remove(item)">Șterge</button>
+                </td>
+              </tr>
+              @if (editing() === item) {
+                <tr><td colspan="6"><app-item-form [fields]="fields.projects" [item]="editItem()" [busy]="busy()" (save)="save($event)" (cancel)="editing.set(null)" /></td></tr>
+              }
+            }
+          </tbody>
+        </table>
+      </div>
+    } @else {
+      <ul class="list">
+        @for (item of visibleItems(); track item.id) {
+          <li>
+            <span>{{ label(item) }}</span>
+            <span class="row-actions">
+              <button class="btn small ghost" type="button" (click)="editing.set(item)">Editează</button>
+              <button class="btn small danger" type="button" (click)="remove(item)">Șterge</button>
+            </span>
+          </li>
+          @if (editing() === item) {
+            <app-item-form [fields]="fields[collection()]" [item]="editItem()" [busy]="busy()" (save)="save($event)" (cancel)="editing.set(null)" />
+          }
+        } @empty {
+          <li class="muted">Nimic încă.</li>
+        }
+      </ul>
+    }
+  }
+</section>

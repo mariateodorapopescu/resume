@@ -1,0 +1,461 @@
+{
+  "profile": {
+    "name": "Maria-Teodora Popescu",
+    "tagline": "Computer Science Student",
+    "photo": "assets/itsme.jpg",
+    "contacts": [
+      {
+        "kind": "phone",
+        "label": "+40 787 763 178",
+        "url": "tel:+40787763178"
+      },
+      {
+        "kind": "email",
+        "label": "popescumariateodora@yahoo.com",
+        "url": "mailto:popescumariateodora@yahoo.com"
+      },
+      {
+        "kind": "linkedin",
+        "label": "LinkedIn Profile",
+        "url": "https://www.linkedin.com/in/mariateodorapopescu/"
+      },
+      {
+        "kind": "github",
+        "label": "GitHub Portfolio",
+        "url": "https://github.com/mariateodorapopescu"
+      }
+    ],
+    "github_username": "mariateodorapopescu"
+  },
+  "education": [
+    {
+      "institution": "University POLITEHNICA of Bucharest",
+      "degree": "Bachelor's Degree in Computer Science and Engineering",
+      "period": "2021 – 2025 (Expected)",
+      "coursework": [
+        "Distributed Data Bases",
+        "Database Administration",
+        "Software Project Management",
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming",
+        "Operating System Usage",
+        "Communication Protocols",
+        "Local Networks"
+      ],
+      "order": 0
+    }
+  ],
+  "experience": [
+    {
+      "role": "Undergraduate Teaching Assistant",
+      "period": "February 2024 – June 2024",
+      "organization": "Communication Protocols Course | University POLITEHNICA of Bucharest",
+      "description": "Collaborated with course professors to develop comprehensive teaching materials and provided personalized academic support to undergraduate students. Enhanced student understanding of communication protocols and networking concepts through structured tutoring sessions and practical demonstrations.",
+      "highlights": [],
+      "order": 0
+    }
+  ],
+  "projects": [
+    {
+      "slug": "leave-management-system",
+      "title": "Leave Management System",
+      "period": "July – August 2024",
+      "tech": [
+        "Java",
+        "JSP",
+        "Servlet",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PL/SQL",
+        "MySQL",
+        "Eclipse IDE"
+      ],
+      "highlights": [
+        "Developed a comprehensive full-stack web application for employee leave planning with hierarchical approval workflows",
+        "Implemented secure OTP authentication via email, robust login/logout systems, and role-based dashboard interfaces",
+        "Built automated PDF report generation capabilities and implemented password encryption using BCrypt for enhanced security",
+        "Designed intuitive user interfaces to improve user engagement and optimized business workflows for efficient leave management",
+        "Developed automated reporting tools providing valuable insights on leave usage trends to support management decision-making"
+      ],
+      "summary": "Developed a comprehensive full-stack web application for employee leave planning with hierarchical approval workflows",
+      "repo_url": null,
+      "demo_url": null,
+      "github_name": null,
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 0,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "intelligent-timetable-generator",
+      "title": "Intelligent Timetable Generator",
+      "period": "April 2024",
+      "tech": [
+        "Python",
+        "Artificial Intelligence",
+        "Heuristic Algorithms"
+      ],
+      "highlights": [
+        "Implemented an automatic timetable generation solution utilizing advanced AI algorithms to generate optimized schedules",
+        "Employed heuristic and numerical analysis algorithms including Hill Climbing and Monte Carlo Tree Search methods",
+        "Optimized algorithmic performance to satisfy both soft and hard constraints including room assignments, professor availability, and course requirements",
+        "Conducted comprehensive performance analysis: Hill Climbing demonstrated faster execution but higher error rates, while Monte Carlo Tree Search provided more stable solutions with increased computational resource requirements"
+      ],
+      "summary": "Implemented an automatic timetable generation solution utilizing advanced AI algorithms to generate optimized schedules",
+      "repo_url": "https://github.com/mariateodorapopescu/orareeee",
+      "demo_url": null,
+      "github_name": "orareeee",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 1,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "multithreaded-task-scheduler",
+      "title": "Multithreaded Task Scheduler",
+      "period": "December 2023",
+      "tech": [
+        "Java",
+        "Multithreading",
+        "Concurrent Programming"
+      ],
+      "highlights": [
+        "Developed comprehensive understanding of parallel computing concepts including task parallelism, concurrency control, and load balancing techniques",
+        "Implemented multiple advanced scheduling algorithms: Round Robin, Shortest Queue, Size Interval Task Assignment, and Least Work Left",
+        "Integrated sophisticated thread signaling mechanisms for wake-up and execution management with proper synchronization protocols"
+      ],
+      "summary": "Developed comprehensive understanding of parallel computing concepts including task parallelism, concurrency control, and load balancing techniques",
+      "repo_url": "https://github.com/mariateodorapopescu/task-scheduler-java",
+      "demo_url": null,
+      "github_name": "task-scheduler-java",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 2,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "diamonds-vs-hexagones-game-engine",
+      "title": "Diamonds VS Hexagones Game Engine",
+      "period": "November 2023",
+      "tech": [
+        "C++",
+        "OpenGL",
+        "GLM Library",
+        "Computer Graphics"
+      ],
+      "highlights": [
+        "Developed a sophisticated tower defense game inspired by Plants vs. Zombies using C++ with OpenGL graphics library and GLM mathematical library",
+        "Implemented complex game mechanics including character movement systems, collision detection algorithms, and resource management frameworks",
+        "Enhanced problem-solving capabilities by addressing challenges in real-time rendering, smooth animation systems, and responsive user interaction",
+        "Features strategic diamond placement mechanics for base defense against hexagon enemies with automatic targeting and projectile systems"
+      ],
+      "summary": "Developed a sophisticated tower defense game inspired by Plants vs. Zombies using C++ with OpenGL graphics library and GLM mathematical library",
+      "repo_url": "https://github.com/mariateodorapopescu/rhombuses_vs_hexagoes",
+      "demo_url": null,
+      "github_name": "rhombuses_vs_hexagoes",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 3,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "parallel-marching-squares-algorithm",
+      "title": "Parallel Marching Squares Algorithm",
+      "period": "October 2023",
+      "tech": [
+        "C",
+        "PThreads",
+        "Parallel Computing"
+      ],
+      "highlights": [
+        "Developed comprehensive understanding of parallel computing concepts and techniques utilizing PThreads library",
+        "Gained practical experience in parallelizing computational algorithms for improved performance and efficiency",
+        "Enhanced problem-solving skills in optimizing algorithms specifically for parallel execution environments",
+        "Conducted extensive performance testing by analyzing algorithm speedup across varying thread counts to determine optimal parallelization strategies"
+      ],
+      "summary": "Developed comprehensive understanding of parallel computing concepts and techniques utilizing PThreads library",
+      "repo_url": "https://github.com/mariateodorapopescu/marching_squares",
+      "demo_url": null,
+      "github_name": "marching_squares",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 4,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "vanillatodo-list-web-application",
+      "title": "VanillaTODO List Web Application",
+      "period": "July 2023",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "DOM Manipulation"
+      ],
+      "highlights": [
+        "Developed a comprehensive interactive TODO List web application as part of Cisco WebAcademy Web101 certification course",
+        "Implemented dynamic task management functionality including adding, editing, and deleting tasks with advanced DOM manipulation techniques",
+        "Added sophisticated task categorization system with filtering options: All Tasks, Completed, Work In Progress, and Deleted",
+        "Integrated real-time weather API updates and personalized greeting systems to enhance user experience and engagement",
+        "Ensured responsive design compatibility across various devices utilizing modern web technologies and best practices"
+      ],
+      "summary": "Developed a comprehensive interactive TODO List web application as part of Cisco WebAcademy Web101 certification course",
+      "repo_url": "https://github.com/mariateodorapopescu/VanillaTODO",
+      "demo_url": "https://fabulous-travesseiro-d534ed.netlify.app/",
+      "github_name": "VanillaTODO",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 5,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "restful-book-server-api",
+      "title": "RESTful Book Server API",
+      "period": "May 2023",
+      "tech": [
+        "C++",
+        "REST API",
+        "JSON Processing",
+        "JWT Authentication"
+      ],
+      "highlights": [
+        "Implemented comprehensive client-server interactions and advanced JSON object parsing for robust web server development",
+        "Refined HTTP request handling to seamlessly integrate JWT token authentication for enhanced security and user verification",
+        "Contributed to the development of seamless client-server communication architecture for library management system",
+        "Demonstrated advanced proficiency in C++ programming and modern web server development methodologies"
+      ],
+      "summary": "Implemented comprehensive client-server interactions and advanced JSON object parsing for robust web server development",
+      "repo_url": "https://github.com/mariateodorapopescu/book-rest-web-server",
+      "demo_url": null,
+      "github_name": "book-rest-web-server",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 6,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "intelligent-chess-bot",
+      "title": "Intelligent Chess Bot",
+      "period": "April 2023",
+      "tech": [
+        "Java",
+        "Game AI",
+        "Algorithm Design"
+      ],
+      "highlights": [
+        "Collaborated with a multidisciplinary team of four developers to design, develop, and deploy a sophisticated Java-based chess bot",
+        "Implemented advanced algorithms for intelligent move generation and strategic decision-making capabilities for Queen, Knight, and Pawn pieces",
+        "Leveraged Git version control system and GitHub collaborative development platform for efficient team coordination and code management"
+      ],
+      "summary": "Collaborated with a multidisciplinary team of four developers to design, develop, and deploy a sophisticated Java-based chess bot",
+      "repo_url": null,
+      "demo_url": null,
+      "github_name": null,
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 7,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "network-notification-system",
+      "title": "Network Notification System",
+      "period": "March 2023",
+      "tech": [
+        "C",
+        "Network Programming",
+        "Socket Programming"
+      ],
+      "highlights": [
+        "Developed comprehensive understanding of communication protocols including TCP and UDP, analyzing their differences, advantages, and specific use cases",
+        "Mastered fundamental concepts of socket programming in C including socket creation, binding, listening, and connection acceptance",
+        "Implemented advanced message routing principles including intelligent forwarding of messages to subscribed clients based on specified topics"
+      ],
+      "summary": "Developed comprehensive understanding of communication protocols including TCP and UDP, analyzing their differences, advantages, and specific use cases",
+      "repo_url": "https://github.com/mariateodorapopescu/subscriber-server",
+      "demo_url": null,
+      "github_name": "subscriber-server",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 8,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "university-online-catalog-system",
+      "title": "University Online Catalog System",
+      "period": "January 2023",
+      "tech": [
+        "Java",
+        "Object-Oriented Programming",
+        "Design Patterns",
+        "Swing GUI"
+      ],
+      "highlights": [
+        "Developed comprehensive Java application simulating university catalog management system with both graphical user interface (Swing) and command-line interface implementations",
+        "Implemented multiple advanced design patterns including Singleton, Factory, Visitor, Observer, and additional architectural patterns",
+        "Created functionality for professors and teaching assistants to input student grades with integrated notification systems",
+        "Integrated automated notification systems to inform parents about their children's academic progress and grade updates"
+      ],
+      "summary": "Developed comprehensive Java application simulating university catalog management system with both graphical user interface (Swing) and command-line interface implementations",
+      "repo_url": "https://github.com/mariateodorapopescu/Online-Catalog",
+      "demo_url": null,
+      "github_name": "Online-Catalog",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 9,
+      "category": "Research & Development"
+    },
+    {
+      "slug": "elf-dynamic-loader",
+      "title": "ELF Dynamic Loader",
+      "period": "November 2022",
+      "tech": [
+        "C",
+        "Linux Systems Programming",
+        "Memory Management"
+      ],
+      "highlights": [
+        "Implemented sophisticated shared/dynamic library ELF loader specifically designed for Linux operating systems",
+        "Developed loader functionality to load executable files into memory utilizing page-by-page demand paging mechanisms",
+        "Designed system architecture to efficiently handle and execute static executable files with optimized memory management"
+      ],
+      "summary": "Implemented sophisticated shared/dynamic library ELF loader specifically designed for Linux operating systems",
+      "repo_url": "https://github.com/mariateodorapopescu/Executable_Loader",
+      "demo_url": null,
+      "github_name": "Executable_Loader",
+      "source": "cv",
+      "featured": true,
+      "hidden": false,
+      "order": 10,
+      "category": "Research & Development"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages - Advanced",
+      "items": [
+        "PL/SQL",
+        "Java",
+        "Python",
+        "C",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "order": 0
+    },
+    {
+      "name": "Programming Languages - Intermediate",
+      "items": [
+        "MongoDB",
+        "C++",
+        "Verilog",
+        "Assembly x86",
+        "MATLAB",
+        "Rust",
+        "C#",
+        "Racket",
+        "Haskell"
+      ],
+      "order": 1
+    },
+    {
+      "name": "Development Tools & Technologies",
+      "items": [
+        "Eclipse IDE",
+        "Power BI",
+        "Linux",
+        "GitHub",
+        "Makefile",
+        "IntelliJ IDEA",
+        "VSCode",
+        "LabVIEW",
+        "LTSpice",
+        "Xilinx",
+        "Vitis HLS",
+        "Docker"
+      ],
+      "order": 2
+    },
+    {
+      "name": "Research Interests & Specializations",
+      "items": [
+        "Data Analytics",
+        "Full-Stack Development",
+        "Software Engineering",
+        "UI/UX Design",
+        "Database Systems",
+        "AI/ML",
+        "Educational Technology",
+        "Computer Science Research"
+      ],
+      "order": 3
+    },
+    {
+      "name": "Professional Competencies",
+      "items": [
+        "Adaptability",
+        "Analytical Thinking",
+        "Problem Solving",
+        "Detail-Oriented Analysis",
+        "Creative Problem-Solving",
+        "Team Leadership"
+      ],
+      "order": 4
+    }
+  ],
+  "activities": [
+    {
+      "title": "Code11 Event Modeling Programming & Project Thinking Workshop",
+      "period": "April 2024",
+      "description": "Advanced workshop focusing on contemporary event modeling methodologies and strategic project thinking approaches in software development.",
+      "order": 0
+    },
+    {
+      "title": "Adobe DevCamp JavaScript Intensive",
+      "period": "December 2023",
+      "description": "Comprehensive professional development program focusing on advanced JavaScript programming techniques and modern web development practices.",
+      "order": 1
+    },
+    {
+      "title": "Student Scientific Communications Session - Specialty Didactics",
+      "period": "May 2023",
+      "description": "Presented academic research paper titled \"From Play to Learning: Transforming Playful Activities into Educational Experiences\" at university-level scientific communications session.",
+      "order": 2
+    },
+    {
+      "title": "Cisco Networking Academy WEB101 Certification",
+      "period": "October 2022 - January 2023",
+      "description": "Completed comprehensive web development certification program covering fundamental and advanced web technologies.",
+      "order": 3
+    },
+    {
+      "title": "Rust Programming Language Workshop",
+      "period": "November 2022",
+      "description": "Professional development workshop conducted by IP Workshop and NXP focusing on systems programming with Rust language.",
+      "order": 4
+    },
+    {
+      "title": "Community Service - Romanian Youth Forum (FTR)",
+      "period": "August 2020 – April 2021",
+      "description": "Volunteer coordinator and active participant in youth development programs and community outreach initiatives.",
+      "order": 5
+    },
+    {
+      "title": "National Computer and Information Technology Olympiad",
+      "period": "May 2019",
+      "description": "Qualified for National Stage competition, demonstrating exceptional programming abilities and advanced problem-solving skills in competitive programming environment.",
+      "order": 6
+    }
+  ]
+}
