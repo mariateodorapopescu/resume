@@ -77,6 +77,16 @@
     </section>
   }
 
+  <section class="panel" appReveal id="projects" aria-labelledby="h-projects">
+    <h2 class="section-title" id="h-projects">Research &amp; Development Projects</h2>
+    @for (p of r.featured_projects; track p.id) {
+      <app-project-card [project]="p" [detailed]="true" />
+    }
+    <p class="center no-print">
+      <a class="btn" routerLink="/projects">See all projects from GitHub →</a>
+    </p>
+  </section>
+
   @if (r.research.length) {
     <section class="panel" appReveal id="research" aria-labelledby="h-research">
       <h2 class="section-title" id="h-research">Research &amp; Publications</h2>
@@ -100,16 +110,6 @@
       }
     </section>
   }
-
-  <section class="panel" appReveal id="projects" aria-labelledby="h-projects">
-    <h2 class="section-title" id="h-projects">Research &amp; Development Projects</h2>
-    @for (p of r.featured_projects; track p.id) {
-      <app-project-card [project]="p" [detailed]="true" />
-    }
-    <p class="center no-print">
-      <a class="btn" routerLink="/projects">See all projects from GitHub →</a>
-    </p>
-  </section>
 
   @if (r.skills.length) {
     <section class="panel" appReveal id="skills" aria-labelledby="h-skills">
