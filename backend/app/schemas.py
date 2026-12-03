@@ -42,6 +42,7 @@ class Profile(Strict):
     tagline: str = Field(default="", max_length=200)
     about: str = Field(default="", max_length=5000)
     photo: str = Field(default="", max_length=300)
+    cv_pdf: str = Field(default="", max_length=300)  # calea PDF-ului cu CV-ul, ex. assets/cv.pdf
     contacts: list[Contact] = []
     github_username: str = Field(default="", max_length=80)
 

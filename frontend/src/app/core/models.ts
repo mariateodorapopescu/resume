@@ -17,6 +17,7 @@ export interface Profile {
   tagline: string;
   about: string;
   photo: string;
+  cv_pdf?: string;
   contacts: Contact[];
   github_username: string;
 }

@@ -17,6 +17,11 @@
         </a>
       }
     </nav>
+    @if (r.profile.cv_pdf) {
+      <p class="cv-download no-print">
+        <a class="btn" [href]="r.profile.cv_pdf" target="_blank" rel="noopener" download>⬇ Download CV (PDF)</a>
+      </p>
+    }
   </header>
 
   @if (r.education.length) {

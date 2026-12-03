@@ -31,6 +31,9 @@
         <div class="field"><label for="pp">Fotografie</label>
           <input id="pp" type="text" name="photo" [ngModel]="p.photo" (ngModelChange)="updateProfile('photo', $event)" />
           <small>calea imaginii din frontend/public, ex: assets/itsme.jpg</small></div>
+        <div class="field"><label for="pcv">CV în format PDF</label>
+          <input id="pcv" type="text" name="cv_pdf" [ngModel]="p.cv_pdf" (ngModelChange)="updateProfile('cv_pdf', $event)" />
+          <small>calea fișierului din frontend/public, ex: assets/cv-maria-teodora-popescu.pdf (gol = fără buton)</small></div>
         <div class="field"><label for="pg">Utilizator GitHub</label>
           <input id="pg" type="text" name="github_username" [ngModel]="p.github_username" (ngModelChange)="updateProfile('github_username', $event)" /></div>
         <div class="field"><label for="pc">Contacte</label>

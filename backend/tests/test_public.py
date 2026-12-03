@@ -1,6 +1,7 @@
 def test_resume_contains_cv_content(client, seeded):
     data = client.get("/api/resume").get_json()
     assert data["profile"]["name"] == "Maria-Teodora Popescu"
+    assert data["profile"]["cv_pdf"].endswith(".pdf")
     assert data["education"][0]["degree"] == "Master's Degree in E-Government"  # cel mai recent primul
     assert data["education"][1]["details"].startswith("Overall GPA")
     assert len(data["featured_projects"]) == 15  # toate proiectele din CV sunt evidențiate
